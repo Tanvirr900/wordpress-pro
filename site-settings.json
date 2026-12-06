@@ -1,0 +1,1018 @@
+{
+  "content": [],
+  "settings": {
+    "template": "default",
+    "colors_enable_styleguide_preview": "yes",
+    "system_colors": [
+      {
+        "_id": "primary",
+        "title": "Primary-85F",
+        "color": "#06285F"
+      },
+      {
+        "_id": "secondary",
+        "title": "Secondary-8A3",
+        "color": "#0948A3"
+      },
+      {
+        "_id": "text",
+        "title": "Text-A5F",
+        "color": "#3A4A5F"
+      },
+      {
+        "_id": "accent",
+        "title": "Accent-ED3",
+        "color": "#0A6ED3"
+      }
+    ],
+    "custom_colors": [
+      {
+        "_id": "p01fff0",
+        "title": "White-BG-FFF",
+        "color": "#FFFFFF"
+      },
+      {
+        "_id": "p02a310",
+        "title": "Ink-A31",
+        "color": "#0B1A31"
+      },
+      {
+        "_id": "p034f70",
+        "title": "BG-Grey-4F7",
+        "color": "#F2F4F7"
+      },
+      {
+        "_id": "p04cf20",
+        "title": "BG-Alt-CF2",
+        "color": "#E8ECF2"
+      },
+      {
+        "_id": "p05a7f0",
+        "title": "Muted-A7F",
+        "color": "#5A6A7F"
+      },
+      {
+        "_id": "p06e980",
+        "title": "Steel-E98",
+        "color": "#045E98"
+      },
+      {
+        "_id": "p07ef80",
+        "title": "Tint-EF8",
+        "color": "#E7EEF8"
+      },
+      {
+        "_id": "p081f30",
+        "title": "Tint-Strong-1F3",
+        "color": "#D4E1F3"
+      },
+      {
+        "_id": "p092ea0",
+        "title": "Line-2EA",
+        "color": "#DCE2EA"
+      },
+      {
+        "_id": "p103e00",
+        "title": "Line-Strong-3E0",
+        "color": "#C9D3E0"
+      },
+      {
+        "_id": "p11bf20",
+        "title": "Ice-Blue-BF2",
+        "color": "#BFD3F2"
+      },
+      {
+        "_id": "p126f00",
+        "title": "Sky-Light-6F0",
+        "color": "#8FB6F0"
+      },
+      {
+        "_id": "p13f380",
+        "title": "Success-Green-F38",
+        "color": "#155F38"
+      },
+      {
+        "_id": "p145ee0",
+        "title": "Success-BG-5EE",
+        "color": "#E8F5EE"
+      },
+      {
+        "_id": "p153180",
+        "title": "Error-Red-318",
+        "color": "#B42318"
+      },
+      {
+        "_id": "p16e000",
+        "title": "Warn-Amber-E00",
+        "color": "#6B4E00"
+      },
+      {
+        "_id": "p179a80",
+        "title": "Warn-BG-9A8",
+        "color": "#FFE9A8"
+      }
+    ],
+    "typography_enable_styleguide_preview": "yes",
+    "system_typography": [
+      {
+        "_id": "primary",
+        "title": "Primary(Ge/52/5/1.06/-0.03)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 52,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.06,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.03,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 42,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 34,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "secondary",
+        "title": "Secondary(Ge/34/5/1.14/-0.02)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 34,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.14,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.02,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 30,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 26,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "text",
+        "title": "Text(In/16/4/1.65)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.65,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "accent",
+        "title": "Accent(Ge/15.5/5/1/-0.005)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 15.5,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.005,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 15.5,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+        }
+      }
+    ],
+    "custom_typography": [
+      {
+        "_id": "t01h460",
+        "title": "Heading-46(Ge/46/5/1.08/-0.02)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 46,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.08,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.02,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 38,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 34,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t02st42",
+        "title": "Statement-42(Ge/42/5/1.18/-0.025)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 42,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.18,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.025,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 34,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 26,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t03h360",
+        "title": "Heading-36(Ge/36/5/1.18/-0.025)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 36,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.18,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.025,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 30,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 24,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t04h280",
+        "title": "Heading-28(Ge/28/5/1.2/-0.02)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 28,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.2,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.02,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 24,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t05h240",
+        "title": "Heading-24(Ge/24/5/1.25/-0.015)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 24,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.25,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.015,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t06h220",
+        "title": "Tag-22(Ge/22/5/1.3/-0.02)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 22,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.3,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.02,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t07h200",
+        "title": "Heading-20(Ge/20/5/1.3/-0.01)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.3,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.01,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t08ld19",
+        "title": "Lead-19(In/19/4/1.6)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 19,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.6,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        },
+        "typography_font_size_tablet": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+        },
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 17,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t09tl18",
+        "title": "Title-18(Ge/18/5/1.4/-0.01)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.4,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.01,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t10tx17",
+        "title": "Text-17(In/17/4/1.6)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 17,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.6,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t11mn15",
+        "title": "Menu(Ge/15.5/5/1.2/-0.005)",
+        "typography_typography": "custom",
+        "typography_font_family": "Geist",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 15.5,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.2,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": -0.005,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t12ms15",
+        "title": "Menu-Sub(In/15/5/1.35)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 15,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.35,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t13eb14",
+        "title": "Eyebrow(In/14/5/1/0.005)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0.005,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t14lb14",
+        "title": "Label-14(In/14/5/1.4)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.4,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t15tx14",
+        "title": "Font-14(In/14/4/1.5)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 14,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.5,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t16ch13",
+        "title": "Chip-13(In/13/5/1.4)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 13,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.4,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        }
+      },
+      {
+        "_id": "t17cp12",
+        "title": "Caption-12.5(In/12.5/4/1.4)",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+          "unit": "px",
+          "size": 12.5,
+          "sizes": []
+        },
+        "typography_text_transform": "none",
+        "typography_line_height": {
+          "unit": "em",
+          "size": 1.4,
+          "sizes": []
+        },
+        "typography_letter_spacing": {
+          "unit": "em",
+          "size": 0,
+          "sizes": []
+        }
+      }
+    ],
+    "default_generic_fonts": "Sans-serif",
+    "button_border_border": "solid",
+    "button_border_width": {
+      "unit": "px",
+      "top": "1.5",
+      "right": "1.5",
+      "bottom": "1.5",
+      "left": "1.5",
+      "isLinked": true
+    },
+    "button_border_radius": {
+      "unit": "px",
+      "top": "12",
+      "right": "12",
+      "bottom": "12",
+      "left": "12",
+      "isLinked": true
+    },
+    "button_hover_border_border": "solid",
+    "button_hover_border_width": {
+      "unit": "px",
+      "top": "1.5",
+      "right": "1.5",
+      "bottom": "1.5",
+      "left": "1.5",
+      "isLinked": true
+    },
+    "button_padding": {
+      "unit": "px",
+      "top": "17",
+      "right": "24",
+      "bottom": "17",
+      "left": "24",
+      "isLinked": false
+    },
+    "form_field_border_border": "solid",
+    "form_field_border_width": {
+      "unit": "px",
+      "top": "1",
+      "right": "1",
+      "bottom": "1",
+      "left": "1",
+      "isLinked": true
+    },
+    "form_field_border_radius": {
+      "unit": "px",
+      "top": "10",
+      "right": "10",
+      "bottom": "10",
+      "left": "10",
+      "isLinked": true
+    },
+    "form_field_padding": {
+      "unit": "px",
+      "top": "14",
+      "right": "16",
+      "bottom": "14",
+      "left": "16",
+      "isLinked": false
+    },
+    "container_width": {
+      "unit": "px",
+      "size": 1440,
+      "sizes": []
+    },
+    "container_width_tablet": {
+      "unit": "px",
+      "size": "",
+      "sizes": []
+    },
+    "container_width_mobile": {
+      "unit": "px",
+      "size": "",
+      "sizes": []
+    },
+    "container_padding": {
+      "unit": "px",
+      "top": "112",
+      "right": "48",
+      "bottom": "112",
+      "left": "48",
+      "isLinked": false
+    },
+    "container_padding_laptop": {
+      "unit": "px",
+      "top": "112",
+      "right": "32",
+      "bottom": "112",
+      "left": "32",
+      "isLinked": false
+    },
+    "container_padding_tablet": {
+      "unit": "px",
+      "top": "80",
+      "right": "20",
+      "bottom": "80",
+      "left": "20",
+      "isLinked": false
+    },
+    "container_padding_mobile": {
+      "unit": "px",
+      "top": "80",
+      "right": "20",
+      "bottom": "80",
+      "left": "20",
+      "isLinked": false
+    },
+    "space_between_widgets": {
+      "column": "0",
+      "row": "0",
+      "isLinked": true,
+      "unit": "px",
+      "size": 0
+    },
+    "page_title_selector": "h1.entry-title",
+    "active_breakpoints": [
+      "viewport_mobile",
+      "viewport_tablet",
+      "viewport_laptop"
+    ],
+    "viewport_mobile": 640,
+    "viewport_md": 641,
+    "viewport_tablet": 1000,
+    "viewport_lg": 1001,
+    "viewport_laptop": 1180,
+    "default_page_template": "elementor_header_footer",
+    "hello_footer_copyright_text": "© 2026 Primesta Gruppe. Alle Rechte vorbehalten.",
+    "activeItemIndex": 1,
+    "__globals__": {
+      "body_color": "globals/colors?id=text",
+      "body_background_color": "globals/colors?id=p034f70",
+      "body_typography_typography": "globals/typography?id=text",
+      "link_normal_color": "globals/colors?id=secondary",
+      "link_hover_color": "globals/colors?id=primary",
+      "h1_color": "globals/colors?id=p02a310",
+      "h1_typography_typography": "globals/typography?id=primary",
+      "h2_color": "globals/colors?id=p02a310",
+      "h2_typography_typography": "globals/typography?id=secondary",
+      "h3_color": "globals/colors?id=p02a310",
+      "h3_typography_typography": "globals/typography?id=t07h200",
+      "h4_color": "globals/colors?id=p02a310",
+      "h4_typography_typography": "globals/typography?id=t09tl18",
+      "button_typography_typography": "globals/typography?id=accent",
+      "button_text_color": "globals/colors?id=p01fff0",
+      "button_background_color": "globals/colors?id=secondary",
+      "button_border_color": "globals/colors?id=secondary",
+      "button_hover_text_color": "globals/colors?id=p01fff0",
+      "button_hover_background_color": "globals/colors?id=primary",
+      "button_hover_border_color": "globals/colors?id=primary",
+      "form_label_color": "globals/colors?id=p02a310",
+      "form_label_typography_typography": "globals/typography?id=t14lb14",
+      "form_field_typography_typography": "globals/typography?id=text",
+      "form_field_text_color": "globals/colors?id=p02a310",
+      "form_field_background_color": "globals/colors?id=p034f70",
+      "form_field_border_color": "globals/colors?id=p092ea0",
+      "form_field_focus_border_color": "globals/colors?id=secondary"
+    }
+  },
+  "metadata": [],
+  "theme": {
+    "name": "Hello Elementor Child",
+    "theme_uri": "https://github.com/elementor/hello-theme-child/",
+    "version": "2.0.0",
+    "slug": "hello-theme-child"
+  },
+  "experiments": {
+    "e_font_icon_svg": {
+      "name": "e_font_icon_svg",
+      "title": "Inline Font Icons",
+      "state": "default",
+      "default": "active",
+      "release_status": "stable"
+    },
+    "additional_custom_breakpoints": {
+      "name": "additional_custom_breakpoints",
+      "title": "Additional Custom Breakpoints",
+      "state": "default",
+      "default": "active",
+      "release_status": "stable"
+    },
+    "container": {
+      "name": "container",
+      "title": "Container",
+      "state": "default",
+      "default": "active",
+      "release_status": "stable"
+    },
+    "e_optimized_markup": {
+      "name": "e_optimized_markup",
+      "title": "Optimized Markup",
+      "state": "default",
+      "default": "active",
+      "release_status": "stable"
+    },
+    "e_optimized_css_files": {
+      "name": "e_optimized_css_files",
+      "title": "Optimized CSS Files",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "alpha"
+    },
+    "theme_builder_v2": {
+      "name": "theme_builder_v2",
+      "title": "Default to New Theme Builder",
+      "state": "default",
+      "default": "active",
+      "release_status": "stable"
+    },
+    "hello-theme-header-footer": {
+      "name": "hello-theme-header-footer",
+      "title": "Header &amp; Footer",
+      "state": "default",
+      "default": "active",
+      "release_status": "stable"
+    },
+    "nested-elements": {
+      "name": "nested-elements",
+      "title": "Nested Elements",
+      "state": "default",
+      "default": "active",
+      "release_status": "stable"
+    },
+    "pages_panel": {
+      "name": "pages_panel",
+      "title": "Pages Panel",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "alpha"
+    },
+    "e_atomic_elements": {
+      "name": "e_atomic_elements",
+      "title": "Atomic Widgets",
+      "state": "inactive",
+      "default": "active",
+      "release_status": "beta"
+    },
+    "launchpad-checklist": {
+      "name": "launchpad-checklist",
+      "title": "Launchpad Checklist",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "stable"
+    },
+    "e_page_audit": {
+      "name": "e_page_audit",
+      "title": "Page Audit",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "beta"
+    },
+    "e_opt_in_v4": {
+      "name": "e_opt_in_v4",
+      "title": "Editor V4",
+      "state": "inactive",
+      "default": "active",
+      "release_status": "alpha"
+    },
+    "e_angie_in_panels": {
+      "name": "e_angie_in_panels",
+      "title": "Angie in editor panels",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "dev"
+    },
+    "markdown_rendering": {
+      "name": "markdown_rendering",
+      "title": "Generate website markdown",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "alpha"
+    },
+    "agents_llms_txt": {
+      "name": "agents_llms_txt",
+      "title": "Agents llms.txt",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "dev"
+    },
+    "e_assets_manager": {
+      "name": "e_assets_manager",
+      "title": "Dynamic Assets Management",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "dev"
+    },
+    "import-export-customization": {
+      "name": "import-export-customization",
+      "title": "Import/Export Customization",
+      "state": "default",
+      "default": "active",
+      "release_status": "beta"
+    },
+    "e_onboarding": {
+      "name": "e_onboarding",
+      "title": "New Onboarding",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "dev"
+    },
+    "e_pro_atomic_form": {
+      "name": "e_pro_atomic_form",
+      "title": "Atomic Form",
+      "state": "default",
+      "default": "active",
+      "release_status": "dev"
+    },
+    "e_pro_collection_loop": {
+      "name": "e_pro_collection_loop",
+      "title": "Loop",
+      "state": "default",
+      "default": "active",
+      "release_status": "beta"
+    },
+    "mega-menu": {
+      "name": "mega-menu",
+      "title": "Menu",
+      "state": "default",
+      "default": "active",
+      "release_status": "beta"
+    },
+    "in_editor_feedback": {
+      "name": "in_editor_feedback",
+      "title": "In-Editor Feedback",
+      "state": "default",
+      "default": "inactive",
+      "release_status": "beta"
+    },
+    "editor_events": {
+      "name": "editor_events",
+      "title": "Elementor Editor Events",
+      "state": "default",
+      "default": "active",
+      "release_status": "alpha"
+    }
+  }
+}

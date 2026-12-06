@@ -1,0 +1,780 @@
+{
+  "content": [
+    {
+      "id": "ftr0001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Footer Wrapper",
+        "html_tag": "footer",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1440,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "48",
+          "bottom": "0",
+          "left": "48",
+          "isLinked": false
+        },
+        "padding_laptop": {
+          "unit": "px",
+          "top": "80",
+          "right": "32",
+          "bottom": "0",
+          "left": "32",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "64",
+          "right": "20",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "20",
+          "bottom": "0",
+          "left": "20",
+          "isLinked": false
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "column": "0",
+          "row": "0",
+          "isLinked": true,
+          "unit": "px",
+          "size": 0
+        },
+        "background_background": "classic",
+        "overflow": "hidden",
+        "_css_classes": "ftr",
+        "__globals__": {
+          "background_color": "globals/colors?id=secondary"
+        }
+      },
+      "elements": [
+        {
+          "id": "ftgrid1",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Footer Top Grid",
+            "container_type": "grid",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "grid_columns_grid": {
+              "unit": "custom",
+              "size": "1.4fr 1fr 1fr 1.1fr",
+              "sizes": []
+            },
+            "grid_columns_grid_laptop": {
+              "unit": "fr",
+              "size": 2,
+              "sizes": []
+            },
+            "grid_columns_grid_tablet": {
+              "unit": "fr",
+              "size": 2,
+              "sizes": []
+            },
+            "grid_columns_grid_mobile": {
+              "unit": "fr",
+              "size": 2,
+              "sizes": []
+            },
+            "grid_rows_grid": {
+              "unit": "custom",
+              "size": "auto",
+              "sizes": []
+            },
+            "grid_rows_grid_laptop": {
+              "unit": "custom",
+              "size": "auto",
+              "sizes": []
+            },
+            "grid_rows_grid_tablet": {
+              "unit": "custom",
+              "size": "auto",
+              "sizes": []
+            },
+            "grid_rows_grid_mobile": {
+              "unit": "custom",
+              "size": "auto",
+              "sizes": []
+            },
+            "grid_gaps": {
+              "column": "48",
+              "row": "48",
+              "isLinked": true,
+              "unit": "px",
+              "size": 48
+            },
+            "grid_gaps_mobile": {
+              "column": "20",
+              "row": "36",
+              "isLinked": false,
+              "unit": "px",
+              "size": 20
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "56",
+              "left": "0",
+              "isLinked": false
+            },
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "1",
+              "left": "0",
+              "isLinked": false
+            },
+            "border_color": "rgba(255, 255, 255, 0.18)",
+            "custom_css": "@media (max-width: 640px) {\n  selector > .e-con:first-child,\n  selector > .e-con:last-child,\n  selector > .e-con-inner > .e-con:first-child,\n  selector > .e-con-inner > .e-con:last-child {\n    grid-column: 1 / -1;\n  }\n}\n\n@media (max-width: 860px) {\n  selector .elementor-icon-list-item > a,\n  selector .elementor-text-editor a {\n    min-height: 44px;\n    display: inline-flex;\n    align-items: center;\n  }\n}"
+          },
+          "elements": [
+            {
+              "id": "ftcol01",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Footer Brand",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true,
+                  "unit": "px",
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "ftlogo1",
+                  "elType": "widget",
+                  "widgetType": "theme-site-logo",
+                  "settings": {
+                    "image_size": "full",
+                    "align": "left",
+                    "width": {
+                      "unit": "px",
+                      "size": 170,
+                      "sizes": []
+                    },
+                    "link_to": "site_url",
+                    "custom_css": "selector img {\n  height: 52px;\n  width: auto;\n  object-fit: contain;\n  filter: brightness(0) invert(1);\n}"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "fttag01",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Vereint Werte schaffen.",
+                    "header_size": "div",
+                    "__globals__": {
+                      "typography_typography": "globals/typography?id=t06h220",
+                      "title_color": "globals/colors?id=p01fff0"
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "0",
+                      "bottom": "10",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ftdesc1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Ihre Unternehmensgruppe für integrale Gesamtplanung, Bau und Immobilieninvestitionen in der Ostschweiz.</p>",
+                    "text_color": "rgba(255, 255, 255, 0.8)",
+                    "__globals__": {
+                      "typography_typography": "globals/typography?id=text"
+                    },
+                    "custom_css": "selector {\n  max-width: 34ch;\n}"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ftcol02",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Unternehmen Links",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true,
+                  "unit": "px",
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "ftuhd01",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Unternehmen",
+                    "header_size": "p",
+                    "__globals__": {
+                      "typography_typography": "globals/typography?id=t14lb14"
+                    },
+                    "title_color": "rgba(255, 255, 255, 0.7)",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ftuls01",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "settings": {
+                    "view": "traditional",
+                    "icon_list": [
+                      {
+                        "_id": "ftuls01i1",
+                        "text": "Karakurt Holding AG",
+                        "selected_icon": {
+                          "value": "fas fa-plus",
+                          "library": "fa-solid"
+                        },
+                        "link": {
+                          "url": "/karakurt-holding/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftuls01i2",
+                        "text": "Complena AG",
+                        "selected_icon": {
+                          "value": "fas fa-plus",
+                          "library": "fa-solid"
+                        },
+                        "link": {
+                          "url": "/complena-ag/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftuls01i3",
+                        "text": "Primesta GmbH – Immoinvest",
+                        "selected_icon": {
+                          "value": "fas fa-plus",
+                          "library": "fa-solid"
+                        },
+                        "link": {
+                          "url": "/primesta-immoinvest/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftuls01i4",
+                        "text": "Primesta Immobilien & Treuhand GmbH",
+                        "selected_icon": {
+                          "value": "fas fa-plus",
+                          "library": "fa-solid"
+                        },
+                        "link": {
+                          "url": "/primesta-immobilien-treuhand/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      }
+                    ],
+                    "space_between": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "space_between_mobile": {
+                      "unit": "px",
+                      "size": 4,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 11,
+                      "sizes": []
+                    },
+                    "text_indent": {
+                      "unit": "px",
+                      "size": 8,
+                      "sizes": []
+                    },
+                    "icon_color_hover_transition": {
+                      "unit": "s",
+                      "size": 0.3,
+                      "sizes": []
+                    },
+                    "text_color_hover": "rgba(255, 255, 255, 0.72)",
+                    "icon_color_hover": "rgba(255, 255, 255, 0.72)",
+                    "text_color_hover_transition": {
+                      "unit": "s",
+                      "size": 0.3,
+                      "sizes": []
+                    },
+                    "__globals__": {
+                      "icon_typography_typography": "globals/typography?id=t12ms15",
+                      "text_color": "globals/colors?id=p01fff0",
+                      "icon_color": "globals/colors?id=p01fff0"
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ftcol03",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Menü Links",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true,
+                  "unit": "px",
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "ftmhd01",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Menü",
+                    "header_size": "p",
+                    "__globals__": {
+                      "typography_typography": "globals/typography?id=t14lb14"
+                    },
+                    "title_color": "rgba(255, 255, 255, 0.7)",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ftmls01",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "settings": {
+                    "view": "traditional",
+                    "icon_list": [
+                      {
+                        "_id": "ftmls01i1",
+                        "text": "Home",
+                        "selected_icon": {
+                          "value": "",
+                          "library": ""
+                        },
+                        "link": {
+                          "url": "/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftmls01i2",
+                        "text": "Über uns",
+                        "selected_icon": {
+                          "value": "",
+                          "library": ""
+                        },
+                        "link": {
+                          "url": "/primesta-gruppe/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftmls01i3",
+                        "text": "Alle Unternehmen",
+                        "selected_icon": {
+                          "value": "",
+                          "library": ""
+                        },
+                        "link": {
+                          "url": "/unternehmen/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftmls01i4",
+                        "text": "Referenzen",
+                        "selected_icon": {
+                          "value": "",
+                          "library": ""
+                        },
+                        "link": {
+                          "url": "/referenzen/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftmls01i5",
+                        "text": "Aktuelles",
+                        "selected_icon": {
+                          "value": "",
+                          "library": ""
+                        },
+                        "link": {
+                          "url": "/aktuelles/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      {
+                        "_id": "ftmls01i6",
+                        "text": "Kontakt",
+                        "selected_icon": {
+                          "value": "",
+                          "library": ""
+                        },
+                        "link": {
+                          "url": "/kontakt/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      }
+                    ],
+                    "space_between": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "space_between_mobile": {
+                      "unit": "px",
+                      "size": 4,
+                      "sizes": []
+                    },
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 0,
+                      "sizes": []
+                    },
+                    "text_indent": {
+                      "unit": "px",
+                      "size": 0,
+                      "sizes": []
+                    },
+                    "icon_color_hover_transition": {
+                      "unit": "s",
+                      "size": 0.3,
+                      "sizes": []
+                    },
+                    "text_color_hover": "rgba(255, 255, 255, 0.72)",
+                    "icon_color_hover": "rgba(255, 255, 255, 0.72)",
+                    "text_color_hover_transition": {
+                      "unit": "s",
+                      "size": 0.3,
+                      "sizes": []
+                    },
+                    "__globals__": {
+                      "icon_typography_typography": "globals/typography?id=t12ms15",
+                      "text_color": "globals/colors?id=p01fff0",
+                      "icon_color": "globals/colors?id=p01fff0"
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ftcol04",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Kontakt Info",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "flex-start",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true,
+                  "unit": "px",
+                  "size": 0
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "ftkhd01",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Kontakt",
+                    "header_size": "p",
+                    "__globals__": {
+                      "typography_typography": "globals/typography?id=t14lb14"
+                    },
+                    "title_color": "rgba(255, 255, 255, 0.7)",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "18",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ftkct01",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Primesta Gruppe<br>Gallusstrasse 20<br>9500 Wil SG</p><p><a href=\"tel:+41710000000\">+41 71 000 00 00</a><br><a href=\"mailto:info@primesta.ch\">info@primesta.ch</a></p>",
+                    "paragraph_spacing": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "custom_css": "selector p {\n  line-height: 1.7;\n}\nselector a {\n  transition: opacity .3s;\n}\nselector a:hover {\n  opacity: .72;\n}",
+                    "__globals__": {
+                      "text_color": "globals/colors?id=p01fff0",
+                      "link_color": "globals/colors?id=p01fff0",
+                      "typography_typography": "globals/typography?id=t12ms15"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ftcta01",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Kontakt aufnehmen",
+                    "link": {
+                      "url": "/kontakt/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    },
+                    "icon_align": "right",
+                    "icon_indent": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "button_background_hover_background": "classic",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_css_classes": "pm-btn pm-btn--white",
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=primary",
+                      "background_color": "globals/colors?id=p01fff0",
+                      "border_color": "globals/colors?id=p01fff0",
+                      "hover_color": "globals/colors?id=primary",
+                      "button_background_hover_color": "globals/colors?id=p07ef80",
+                      "button_hover_border_color": "globals/colors?id=p07ef80"
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ftbot01",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Footer Bottom Bar",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_direction_mobile": "column",
+            "flex_justify_content": "space-between",
+            "flex_align_items": "center",
+            "flex_align_items_mobile": "flex-start",
+            "flex_wrap": "wrap",
+            "flex_gap": {
+              "column": "20",
+              "row": "20",
+              "isLinked": true,
+              "unit": "px",
+              "size": 20
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "0",
+              "bottom": "26",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "ftcopy1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>© 2026 Primesta Gruppe. Alle Rechte vorbehalten.</p>",
+                "text_color": "rgba(255, 255, 255, 0.8)",
+                "__globals__": {
+                  "typography_typography": "globals/typography?id=t15tx14"
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ftleg01",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "view": "inline",
+                "icon_list": [
+                  {
+                    "_id": "ftleg1i",
+                    "text": "Impressum",
+                    "selected_icon": {
+                      "value": "",
+                      "library": ""
+                    },
+                    "link": {
+                      "url": "/impressum/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  {
+                    "_id": "ftleg2i",
+                    "text": "Datenschutzerklärung",
+                    "selected_icon": {
+                      "value": "",
+                      "library": ""
+                    },
+                    "link": {
+                      "url": "/datenschutz/",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  }
+                ],
+                "space_between": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "text_color": "rgba(255, 255, 255, 0.8)",
+                "text_color_hover_transition": {
+                  "unit": "s",
+                  "size": 0.3,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "icon_typography_typography": "globals/typography?id=t15tx14",
+                  "text_color_hover": "globals/colors?id=p01fff0"
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Primesta Footer",
+  "type": "footer"
+}

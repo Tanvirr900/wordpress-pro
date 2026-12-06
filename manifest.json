@@ -1,0 +1,68 @@
+{
+  "name": "primesta-gruppe-global-settings",
+  "title": "Primesta Gruppe Global Settings",
+  "description": "Global design tokens (colors, Geist & Inter typography, buttons, forms, layout containers, breakpoints) extracted from static-website/primesta.css for Elementor 4.4.2.",
+  "author": "admin",
+  "version": "3.0",
+  "elementor_version": "4.4.2",
+  "created": "2026-11-29 16:43:06",
+  "thumbnail": false,
+  "site": "https://primesta.ch",
+  "theme": {
+    "name": "Hello Elementor Child",
+    "theme_uri": "https://github.com/elementor/hello-theme-child/",
+    "version": "2.0.0",
+    "slug": "hello-theme-child"
+  },
+  "experiments": [
+    "e_font_icon_svg",
+    "additional_custom_breakpoints",
+    "container",
+    "e_optimized_markup",
+    "e_optimized_css_files",
+    "theme_builder_v2",
+    "hello-theme-header-footer",
+    "nested-elements",
+    "pages_panel",
+    "e_atomic_elements",
+    "launchpad-checklist",
+    "e_page_audit",
+    "e_opt_in_v4",
+    "e_angie_in_panels",
+    "markdown_rendering",
+    "agents_llms_txt",
+    "e_assets_manager",
+    "import-export-customization",
+    "e_onboarding",
+    "e_pro_atomic_form",
+    "e_pro_collection_loop",
+    "mega-menu",
+    "in_editor_feedback",
+    "editor_events"
+  ],
+  "site-settings": {
+    "theme": true,
+    "globalColors": true,
+    "globalFonts": true,
+    "themeStyleSettings": true,
+    "generalSettings": true,
+    "experiments": true,
+    "customCode": true,
+    "customIcons": true,
+    "customFonts": true
+  },
+  "plugins": [
+    {
+      "name": "Elementor",
+      "plugin": "elementor/elementor",
+      "pluginUri": "https://elementor.com/",
+      "version": "4.4.2"
+    },
+    {
+      "name": "Elementor Pro",
+      "plugin": "elementor-pro/elementor-pro",
+      "pluginUri": "https://elementor.com/",
+      "version": "4.4.2"
+    }
+  ]
+}
